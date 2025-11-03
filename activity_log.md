@@ -4,3 +4,4 @@
 - `2025-11-03 15:33:07 +0530` — update slowapi rate limit config
 - `2025-11-03 15:43:33 +0530` — refine isolation forest threshold
 - `2025-11-03 16:22:18 +0530` — fix fastapi async db pool handling
+- `2025-11-03 17:40:11 +0530` — tune xgboost scale_pos_weight notes
