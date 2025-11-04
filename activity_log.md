@@ -5,3 +5,4 @@
 - `2025-11-03 15:43:33 +0530` — refine isolation forest threshold
 - `2025-11-03 16:22:18 +0530` — fix fastapi async db pool handling
 - `2025-11-03 17:40:11 +0530` — tune xgboost scale_pos_weight notes
+- `2025-11-04 14:57:12 +0530` — fix fastapi async db pool handling
