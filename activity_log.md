@@ -8,3 +8,4 @@
 - `2025-11-04 14:57:12 +0530` — fix fastapi async db pool handling
 - `2025-11-04 16:10:49 +0530` — polish streamlit alert table
 - `2025-11-04 16:46:14 +0530` — minor cleanup
+- `2025-11-04 17:50:46 +0530` — add treeshap explanation notes
