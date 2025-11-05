@@ -13,3 +13,4 @@
 - `2025-11-05 12:54:52 +0530` — minor cleanup
 - `2025-11-05 13:45:30 +0530` — fix edge case
 - `2025-11-05 14:40:06 +0530` — update slowapi rate limit config
+- `2025-11-05 15:33:19 +0530` — add treeshap explanation notes
