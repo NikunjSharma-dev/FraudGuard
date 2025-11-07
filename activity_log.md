@@ -15,3 +15,4 @@
 - `2025-11-05 14:40:06 +0530` — update slowapi rate limit config
 - `2025-11-05 15:33:19 +0530` — add treeshap explanation notes
 - `2025-11-07 11:27:23 +0530` — reorganize module structure
+- `2025-11-07 12:28:12 +0530` — clean up formatting
