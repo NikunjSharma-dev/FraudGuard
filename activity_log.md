@@ -19,3 +19,4 @@
 - `2025-11-07 14:24:58 +0530` — improve error messages
 - `2025-11-09 13:11:49 +0530` — update todo checklist
 - `2025-11-09 13:36:02 +0530` — reorganize module structure
+- `2025-11-10 21:43:06 +0530` — adjust logging output
