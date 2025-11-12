@@ -20,3 +20,4 @@
 - `2025-11-09 13:11:49 +0530` — update todo checklist
 - `2025-11-09 13:36:02 +0530` — reorganize module structure
 - `2025-11-10 21:43:06 +0530` — adjust logging output
+- `2025-11-12 14:49:59 +0530` — tune xgboost scale_pos_weight notes
