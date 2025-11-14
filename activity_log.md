@@ -31,3 +31,4 @@
 - `2025-11-14 16:42:48 +0530` — improve error messages
 - `2025-11-14 17:22:13 +0530` — fix fastapi async db pool handling
 - `2025-11-14 18:05:36 +0530` — add benchmark notes
+- `2025-11-14 19:33:14 +0530` — update slowapi rate limit config
