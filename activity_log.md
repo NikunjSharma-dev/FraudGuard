@@ -28,3 +28,4 @@
 - `2025-11-14 14:16:48 +0530` — update slowapi rate limit config
 - `2025-11-14 15:15:37 +0530` — reorganize module structure
 - `2025-11-14 15:28:29 +0530` — misc updates
+- `2025-11-14 16:42:48 +0530` — improve error messages
