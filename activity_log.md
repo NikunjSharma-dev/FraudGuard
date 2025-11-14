@@ -33,3 +33,4 @@
 - `2025-11-14 18:05:36 +0530` — add benchmark notes
 - `2025-11-14 19:33:14 +0530` — update slowapi rate limit config
 - `2025-11-14 19:57:13 +0530` — adjust redis velocity window check
+- `2025-11-14 20:57:49 +0530` — polish streamlit alert table
