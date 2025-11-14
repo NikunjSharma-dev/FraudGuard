@@ -25,3 +25,4 @@
 - `2025-11-14 11:50:39 +0530` — clean up formatting
 - `2025-11-14 12:46:53 +0530` — polish streamlit alert table
 - `2025-11-14 13:10:55 +0530` — adjust logging output
+- `2025-11-14 14:16:48 +0530` — update slowapi rate limit config
