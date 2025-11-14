@@ -30,3 +30,4 @@
 - `2025-11-14 15:28:29 +0530` — misc updates
 - `2025-11-14 16:42:48 +0530` — improve error messages
 - `2025-11-14 17:22:13 +0530` — fix fastapi async db pool handling
+- `2025-11-14 18:05:36 +0530` — add benchmark notes
