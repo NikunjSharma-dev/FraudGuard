@@ -37,3 +37,4 @@
 - `2025-11-16 13:13:41 +0530` — refine isolation forest threshold
 - `2025-11-16 14:14:26 +0530` — misc updates
 - `2025-11-16 14:35:40 +0530` — add treeshap explanation notes
+- `2025-11-16 15:16:02 +0530` — improve error messages
