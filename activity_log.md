@@ -42,3 +42,4 @@
 - `2025-11-16 17:24:36 +0530` — refine isolation forest threshold
 - `2025-11-16 18:44:34 +0530` — fix fastapi async db pool handling
 - `2025-11-16 18:51:20 +0530` — tighten validation checks
+- `2025-11-16 19:33:51 +0530` — add treeshap explanation notes
