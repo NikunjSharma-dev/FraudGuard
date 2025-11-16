@@ -39,3 +39,4 @@
 - `2025-11-16 14:35:40 +0530` — add treeshap explanation notes
 - `2025-11-16 15:16:02 +0530` — improve error messages
 - `2025-11-16 16:02:38 +0530` — polish streamlit alert table
+- `2025-11-16 17:24:36 +0530` — refine isolation forest threshold
