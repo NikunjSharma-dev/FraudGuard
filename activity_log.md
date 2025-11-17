@@ -46,3 +46,4 @@
 - `2025-11-16 20:58:33 +0530` — polish streamlit alert table
 - `2025-11-17 11:07:16 +0530` — reorganize module structure
 - `2025-11-17 11:54:11 +0530` — polish documentation notes
+- `2025-11-17 13:01:18 +0530` — add treeshap explanation notes
