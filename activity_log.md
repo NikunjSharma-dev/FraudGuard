@@ -44,3 +44,4 @@
 - `2025-11-16 18:51:20 +0530` — tighten validation checks
 - `2025-11-16 19:33:51 +0530` — add treeshap explanation notes
 - `2025-11-16 20:58:33 +0530` — polish streamlit alert table
+- `2025-11-17 11:07:16 +0530` — reorganize module structure
