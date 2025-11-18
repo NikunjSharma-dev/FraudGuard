@@ -57,3 +57,4 @@
 - `2025-11-18 16:57:14 +0530` — improve error messages
 - `2025-11-18 17:27:55 +0530` — refine isolation forest threshold
 - `2025-11-18 17:41:02 +0530` — polish streamlit alert table
+- `2025-11-18 18:46:57 +0530` — tune xgboost scale_pos_weight notes
