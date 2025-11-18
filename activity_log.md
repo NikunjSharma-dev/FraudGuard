@@ -56,3 +56,4 @@
 - `2025-11-18 15:57:39 +0530` — update slowapi rate limit config
 - `2025-11-18 16:57:14 +0530` — improve error messages
 - `2025-11-18 17:27:55 +0530` — refine isolation forest threshold
+- `2025-11-18 17:41:02 +0530` — polish streamlit alert table
