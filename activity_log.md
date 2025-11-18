@@ -50,3 +50,4 @@
 - `2025-11-17 14:14:44 +0530` — tune xgboost scale_pos_weight notes
 - `2025-11-17 15:43:45 +0530` — add treeshap explanation notes
 - `2025-11-17 15:59:21 +0530` — update slowapi rate limit config
+- `2025-11-18 12:48:31 +0530` — refine isolation forest threshold
