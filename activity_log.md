@@ -59,3 +59,4 @@
 - `2025-11-18 17:41:02 +0530` — polish streamlit alert table
 - `2025-11-18 18:46:57 +0530` — tune xgboost scale_pos_weight notes
 - `2025-11-19 12:21:25 +0530` — polish streamlit alert table
+- `2025-11-19 13:01:30 +0530` — update slowapi rate limit config
