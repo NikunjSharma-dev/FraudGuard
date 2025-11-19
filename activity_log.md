@@ -66,3 +66,4 @@
 - `2025-11-19 16:30:39 +0530` — clean up formatting
 - `2025-11-19 17:24:52 +0530` — update todo checklist
 - `2025-11-19 18:14:13 +0530` — adjust redis velocity window check
+- `2025-11-19 18:40:08 +0530` — update slowapi rate limit config
