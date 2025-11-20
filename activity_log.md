@@ -70,3 +70,4 @@
 - `2025-11-19 19:31:18 +0530` — reorganize module structure
 - `2025-11-19 20:59:31 +0530` — add treeshap explanation notes
 - `2025-11-19 21:10:17 +0530` — update todo checklist
+- `2025-11-20 12:24:42 +0530` — fix edge case
