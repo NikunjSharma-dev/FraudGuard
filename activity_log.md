@@ -77,3 +77,4 @@
 - `2025-11-21 13:57:43 +0530` — tune xgboost scale_pos_weight notes
 - `2025-11-21 15:02:50 +0530` — update todo checklist
 - `2025-11-21 15:37:02 +0530` — tighten validation checks
+- `2025-11-21 16:12:53 +0530` — polish streamlit alert table
