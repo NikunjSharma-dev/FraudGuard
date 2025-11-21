@@ -76,3 +76,4 @@
 - `2025-11-21 13:24:47 +0530` — adjust redis velocity window check
 - `2025-11-21 13:57:43 +0530` — tune xgboost scale_pos_weight notes
 - `2025-11-21 15:02:50 +0530` — update todo checklist
+- `2025-11-21 15:37:02 +0530` — tighten validation checks
