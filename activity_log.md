@@ -80,3 +80,4 @@
 - `2025-11-21 16:12:53 +0530` — polish streamlit alert table
 - `2025-11-21 16:43:47 +0530` — refine isolation forest threshold
 - `2025-11-21 17:29:11 +0530` — simplify config handling
+- `2025-11-21 18:17:00 +0530` — update slowapi rate limit config
