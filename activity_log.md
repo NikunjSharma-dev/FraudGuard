@@ -74,3 +74,4 @@
 - `2025-11-21 12:03:09 +0530` — simplify config handling
 - `2025-11-21 12:44:12 +0530` — polish documentation notes
 - `2025-11-21 13:24:47 +0530` — adjust redis velocity window check
+- `2025-11-21 13:57:43 +0530` — tune xgboost scale_pos_weight notes
