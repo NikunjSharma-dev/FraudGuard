@@ -72,3 +72,4 @@
 - `2025-11-19 21:10:17 +0530` — update todo checklist
 - `2025-11-20 12:24:42 +0530` — fix edge case
 - `2025-11-21 12:03:09 +0530` — simplify config handling
+- `2025-11-21 12:44:12 +0530` — polish documentation notes
