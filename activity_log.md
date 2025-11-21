@@ -78,3 +78,4 @@
 - `2025-11-21 15:02:50 +0530` — update todo checklist
 - `2025-11-21 15:37:02 +0530` — tighten validation checks
 - `2025-11-21 16:12:53 +0530` — polish streamlit alert table
+- `2025-11-21 16:43:47 +0530` — refine isolation forest threshold
