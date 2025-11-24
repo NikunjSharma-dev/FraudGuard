@@ -88,3 +88,4 @@
 - `2025-11-24 18:59:22 +0530` — reorganize module structure
 - `2025-11-24 19:09:52 +0530` — clean up formatting
 - `2025-11-24 20:38:11 +0530` — fix fastapi async db pool handling
+- `2025-11-24 22:00:13 +0530` — refine isolation forest threshold
