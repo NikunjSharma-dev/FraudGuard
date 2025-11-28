@@ -91,3 +91,4 @@
 - `2025-11-24 22:00:13 +0530` — refine isolation forest threshold
 - `2025-11-25 19:35:13 +0530` — add treeshap explanation notes
 - `2025-11-26 16:29:40 +0530` — tune xgboost scale_pos_weight notes
+- `2025-11-28 14:24:17 +0530` — adjust redis velocity window check
