@@ -97,3 +97,4 @@
 - `2025-12-01 12:02:48 +0530` — simplify config handling
 - `2025-12-01 13:20:20 +0530` — improve error messages
 - `2025-12-01 14:26:01 +0530` — update slowapi rate limit config
+- `2025-12-01 15:47:55 +0530` — minor cleanup
