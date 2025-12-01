@@ -94,3 +94,4 @@
 - `2025-11-28 14:24:17 +0530` — adjust redis velocity window check
 - `2025-11-28 15:13:04 +0530` — fix fastapi async db pool handling
 - `2025-11-28 16:20:15 +0530` — refine isolation forest threshold
+- `2025-12-01 12:02:48 +0530` — simplify config handling
