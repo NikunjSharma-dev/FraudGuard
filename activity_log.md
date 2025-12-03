@@ -106,3 +106,4 @@
 - `2025-12-03 16:48:58 +0530` — misc updates
 - `2025-12-03 17:29:33 +0530` — refactor helper logic
 - `2025-12-03 18:00:42 +0530` — tune xgboost scale_pos_weight notes
+- `2025-12-03 18:15:19 +0530` — refine isolation forest threshold
