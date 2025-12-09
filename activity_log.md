@@ -113,3 +113,4 @@
 - `2025-12-09 12:36:49 +0530` — tune xgboost scale_pos_weight notes
 - `2025-12-09 12:52:16 +0530` — polish documentation notes
 - `2025-12-09 13:22:17 +0530` — polish streamlit alert table
+- `2025-12-09 14:22:47 +0530` — fix fastapi async db pool handling
