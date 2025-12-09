@@ -108,3 +108,4 @@
 - `2025-12-03 18:00:42 +0530` — tune xgboost scale_pos_weight notes
 - `2025-12-03 18:15:19 +0530` — refine isolation forest threshold
 - `2025-12-03 19:26:05 +0530` — polish streamlit alert table
+- `2025-12-09 11:13:51 +0530` — tune xgboost scale_pos_weight notes
