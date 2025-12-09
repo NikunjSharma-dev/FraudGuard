@@ -114,3 +114,4 @@
 - `2025-12-09 12:52:16 +0530` — polish documentation notes
 - `2025-12-09 13:22:17 +0530` — polish streamlit alert table
 - `2025-12-09 14:22:47 +0530` — fix fastapi async db pool handling
+- `2025-12-09 15:02:49 +0530` — adjust logging output
