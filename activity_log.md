@@ -118,3 +118,4 @@
 - `2025-12-09 15:51:19 +0530` — update notes
 - `2025-12-09 16:08:09 +0530` — misc updates
 - `2025-12-12 13:44:31 +0530` — add benchmark notes
+- `2025-12-12 14:00:56 +0530` — adjust redis velocity window check
