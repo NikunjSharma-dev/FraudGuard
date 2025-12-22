@@ -123,3 +123,4 @@
 - `2025-12-22 11:57:37 +0530` — improve error messages
 - `2025-12-22 12:06:44 +0530` — adjust redis velocity window check
 - `2025-12-22 12:50:51 +0530` — polish streamlit alert table
+- `2025-12-22 13:36:48 +0530` — fix off-by-one bug
