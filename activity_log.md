@@ -120,3 +120,4 @@
 - `2025-12-12 13:44:31 +0530` — add benchmark notes
 - `2025-12-12 14:00:56 +0530` — adjust redis velocity window check
 - `2025-12-19 16:11:18 +0530` — fix off-by-one bug
+- `2025-12-22 11:57:37 +0530` — improve error messages
