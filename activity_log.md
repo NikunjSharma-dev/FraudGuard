@@ -128,3 +128,4 @@
 - `2025-12-24 13:37:57 +0530` — polish streamlit alert table
 - `2025-12-24 13:45:54 +0530` — clean up formatting
 - `2025-12-24 14:56:22 +0530` — add treeshap explanation notes
+- `2025-12-25 11:57:13 +0530` — minor cleanup
