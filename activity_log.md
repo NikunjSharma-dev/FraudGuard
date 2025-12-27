@@ -137,3 +137,4 @@
 - `2025-12-27 11:55:33 +0530` — refine isolation forest threshold
 - `2025-12-27 12:07:06 +0530` — improve error messages
 - `2025-12-27 12:51:45 +0530` — clean up formatting
+- `2025-12-27 14:19:21 +0530` — fix fastapi async db pool handling
