@@ -133,3 +133,4 @@
 - `2025-12-25 14:42:25 +0530` — clean up formatting
 - `2025-12-25 16:11:51 +0530` — simplify config handling
 - `2025-12-25 17:28:05 +0530` — add treeshap explanation notes
+- `2025-12-27 11:34:56 +0530` — tune xgboost scale_pos_weight notes
