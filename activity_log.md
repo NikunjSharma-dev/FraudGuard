@@ -144,3 +144,4 @@
 - `2025-12-27 16:59:36 +0530` — adjust redis velocity window check
 - `2025-12-28 10:26:49 +0530` — fix edge case
 - `2025-12-28 11:31:56 +0530` — polish streamlit alert table
+- `2025-12-28 11:36:43 +0530` — adjust logging output
