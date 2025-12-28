@@ -145,3 +145,4 @@
 - `2025-12-28 10:26:49 +0530` — fix edge case
 - `2025-12-28 11:31:56 +0530` — polish streamlit alert table
 - `2025-12-28 11:36:43 +0530` — adjust logging output
+- `2025-12-28 12:10:14 +0530` — refine isolation forest threshold
