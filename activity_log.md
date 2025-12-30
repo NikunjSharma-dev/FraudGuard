@@ -155,3 +155,4 @@
 - `2025-12-30 17:05:53 +0530` — tune xgboost scale_pos_weight notes
 - `2025-12-30 17:12:56 +0530` — polish streamlit alert table
 - `2025-12-30 18:04:06 +0530` — adjust redis velocity window check
+- `2025-12-30 19:27:46 +0530` — simplify config handling
