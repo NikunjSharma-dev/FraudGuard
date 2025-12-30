@@ -156,3 +156,4 @@
 - `2025-12-30 17:12:56 +0530` — polish streamlit alert table
 - `2025-12-30 18:04:06 +0530` — adjust redis velocity window check
 - `2025-12-30 19:27:46 +0530` — simplify config handling
+- `2025-12-30 20:51:34 +0530` — fix fastapi async db pool handling
