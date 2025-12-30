@@ -149,3 +149,4 @@
 - `2025-12-28 14:28:03 +0530` — add treeshap explanation notes
 - `2025-12-30 14:12:01 +0530` — tune xgboost scale_pos_weight notes
 - `2025-12-30 14:57:06 +0530` — polish streamlit alert table
+- `2025-12-30 15:07:40 +0530` — fix fastapi async db pool handling
