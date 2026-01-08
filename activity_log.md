@@ -163,3 +163,4 @@
 - `2026-01-08 12:25:46 +0530` — adjust redis velocity window check
 - `2026-01-08 13:53:36 +0530` — polish streamlit alert table
 - `2026-01-08 15:14:14 +0530` — reorganize module structure
+- `2026-01-08 15:20:47 +0530` — refine isolation forest threshold
