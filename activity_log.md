@@ -165,3 +165,4 @@
 - `2026-01-08 15:14:14 +0530` — reorganize module structure
 - `2026-01-08 15:20:47 +0530` — refine isolation forest threshold
 - `2026-01-14 12:30:03 +0530` — add treeshap explanation notes
+- `2026-01-14 13:01:05 +0530` — polish documentation notes
