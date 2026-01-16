@@ -169,3 +169,4 @@
 - `2026-01-15 18:30:35 +0530` — update slowapi rate limit config
 - `2026-01-16 12:05:06 +0530` — reorganize module structure
 - `2026-01-16 13:26:43 +0530` — tune xgboost scale_pos_weight notes
+- `2026-01-16 14:39:55 +0530` — adjust redis velocity window check
