@@ -167,3 +167,4 @@
 - `2026-01-14 12:30:03 +0530` — add treeshap explanation notes
 - `2026-01-14 13:01:05 +0530` — polish documentation notes
 - `2026-01-15 18:30:35 +0530` — update slowapi rate limit config
+- `2026-01-16 12:05:06 +0530` — reorganize module structure
