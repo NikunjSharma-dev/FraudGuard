@@ -171,3 +171,4 @@
 - `2026-01-16 13:26:43 +0530` — tune xgboost scale_pos_weight notes
 - `2026-01-16 14:39:55 +0530` — adjust redis velocity window check
 - `2026-01-22 17:16:49 +0530` — add benchmark notes
+- `2026-01-22 19:44:17 +0530` — add treeshap explanation notes
