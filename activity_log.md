@@ -175,3 +175,4 @@
 - `2026-01-24 13:52:46 +0530` — reorganize module structure
 - `2026-01-24 15:10:26 +0530` — add treeshap explanation notes
 - `2026-01-24 15:25:27 +0530` — simplify config handling
+- `2026-01-24 15:47:08 +0530` — adjust redis velocity window check
