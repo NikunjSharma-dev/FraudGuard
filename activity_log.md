@@ -178,3 +178,4 @@
 - `2026-01-24 15:47:08 +0530` — adjust redis velocity window check
 - `2026-01-24 16:20:54 +0530` — refactor helper logic
 - `2026-01-24 16:38:36 +0530` — adjust logging output
+- `2026-01-28 10:20:31 +0530` — fix edge case
