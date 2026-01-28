@@ -179,3 +179,4 @@
 - `2026-01-24 16:20:54 +0530` — refactor helper logic
 - `2026-01-24 16:38:36 +0530` — adjust logging output
 - `2026-01-28 10:20:31 +0530` — fix edge case
+- `2026-01-28 11:05:46 +0530` — clean up formatting
