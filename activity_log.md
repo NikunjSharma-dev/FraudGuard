@@ -180,3 +180,4 @@
 - `2026-01-24 16:38:36 +0530` — adjust logging output
 - `2026-01-28 10:20:31 +0530` — fix edge case
 - `2026-01-28 11:05:46 +0530` — clean up formatting
+- `2026-01-28 12:15:48 +0530` — tune xgboost scale_pos_weight notes
