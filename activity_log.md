@@ -187,3 +187,4 @@
 - `2026-05-20 14:04:57 +0530` — tighten validation checks
 - `2026-05-20 14:33:38 +0530` — polish documentation notes
 - `2026-05-20 14:51:13 +0530` — reorganize module structure
+- `2026-05-20 15:20:52 +0530` — add benchmark notes
