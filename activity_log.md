@@ -186,3 +186,4 @@
 - `2026-05-20 13:44:26 +0530` — add treeshap explanation notes
 - `2026-05-20 14:04:57 +0530` — tighten validation checks
 - `2026-05-20 14:33:38 +0530` — polish documentation notes
+- `2026-05-20 14:51:13 +0530` — reorganize module structure
