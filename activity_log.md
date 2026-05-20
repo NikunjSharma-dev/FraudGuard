@@ -181,3 +181,4 @@
 - `2026-01-28 10:20:31 +0530` — fix edge case
 - `2026-01-28 11:05:46 +0530` — clean up formatting
 - `2026-01-28 12:15:48 +0530` — tune xgboost scale_pos_weight notes
+- `2026-05-20 11:31:38 +0530` — fix fastapi async db pool handling
