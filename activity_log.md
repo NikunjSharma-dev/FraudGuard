@@ -184,3 +184,4 @@
 - `2026-05-20 11:31:38 +0530` — fix fastapi async db pool handling
 - `2026-05-20 12:40:23 +0530` — tighten validation checks
 - `2026-05-20 13:44:26 +0530` — add treeshap explanation notes
+- `2026-05-20 14:04:57 +0530` — tighten validation checks
