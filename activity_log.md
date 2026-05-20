@@ -183,3 +183,4 @@
 - `2026-01-28 12:15:48 +0530` — tune xgboost scale_pos_weight notes
 - `2026-05-20 11:31:38 +0530` — fix fastapi async db pool handling
 - `2026-05-20 12:40:23 +0530` — tighten validation checks
+- `2026-05-20 13:44:26 +0530` — add treeshap explanation notes
