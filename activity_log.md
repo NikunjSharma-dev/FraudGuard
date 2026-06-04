@@ -189,3 +189,4 @@
 - `2026-05-20 14:51:13 +0530` — reorganize module structure
 - `2026-05-20 15:20:52 +0530` — add benchmark notes
 - `2026-05-22 13:26:45 +0530` — tune xgboost scale_pos_weight notes
+- `2026-06-04 14:24:36 +0530` — update slowapi rate limit config
