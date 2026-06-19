@@ -191,3 +191,4 @@
 - `2026-05-22 13:26:45 +0530` — tune xgboost scale_pos_weight notes
 - `2026-06-04 14:24:36 +0530` — update slowapi rate limit config
 - `2026-06-04 14:51:57 +0530` — fix off-by-one bug
+- `2026-06-19 12:28:23 +0530` — tune xgboost scale_pos_weight notes
