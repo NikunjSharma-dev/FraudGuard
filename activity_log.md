@@ -194,3 +194,4 @@
 - `2026-06-19 12:28:23 +0530` — tune xgboost scale_pos_weight notes
 - `2026-06-19 13:02:12 +0530` — update slowapi rate limit config
 - `2026-06-19 13:31:34 +0530` — add treeshap explanation notes
+- `2026-06-19 14:50:59 +0530` — improve error messages
