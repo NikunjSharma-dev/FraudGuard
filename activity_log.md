@@ -197,3 +197,4 @@
 - `2026-06-19 14:50:59 +0530` — improve error messages
 - `2026-06-19 15:12:00 +0530` — refine isolation forest threshold
 - `2026-06-19 16:28:11 +0530` — tune xgboost scale_pos_weight notes
+- `2026-07-06 17:19:22 +0530` — simplify config handling
