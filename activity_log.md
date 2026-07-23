@@ -201,3 +201,4 @@
 - `2026-07-18 14:25:23 +0530` — update slowapi rate limit config
 - `2026-07-18 18:14:04 +0530` — adjust redis velocity window check
 - `2026-07-21 12:09:56 +0530` — improve error messages
+- `2026-07-23 17:09:33 +0530` — adjust redis velocity window check
